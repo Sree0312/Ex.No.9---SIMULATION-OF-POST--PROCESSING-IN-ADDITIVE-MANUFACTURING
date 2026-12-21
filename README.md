@@ -46,9 +46,12 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1010" height="480" alt="image" src="https://github.com/user-attachments/assets/fed75322-6c57-4a76-ad3b-3dbe826bcd0b" />
+<img width="1028" height="427" alt="image" src="https://github.com/user-attachments/assets/7aa07e70-025b-4cbd-91b5-a422458e8896" />
+<img width="1022" height="431" alt="image" src="https://github.com/user-attachments/assets/63ed9878-8a11-42c7-9fc0-c8c58f934187" />
 
-### Name:
-### Register Number:
+### Name: GOPIKHA SRI C
+### Register Number:26007358
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
